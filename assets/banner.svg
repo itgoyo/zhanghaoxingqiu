@@ -1,0 +1,73 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="55%" stop-color="#1F2937"/>
+      <stop offset="100%" stop-color="#2B1419"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF2D55"/>
+      <stop offset="100%" stop-color="#E60023"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF3B5C"/>
+      <stop offset="100%" stop-color="#FF6B35"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+
+  <!-- Subtle decorative circles -->
+  <circle cx="1060" cy="60" r="140" fill="#E60023" fill-opacity="0.12"/>
+  <circle cx="1120" cy="260" r="100" fill="#FF6B35" fill-opacity="0.08"/>
+  <circle cx="120" cy="280" r="90" fill="#3B82F6" fill-opacity="0.06"/>
+
+  <!-- Brand Logo Mark -->
+  <rect x="64" y="64" width="68" height="68" rx="18" fill="url(#accent)"/>
+  <circle cx="98" cy="98" r="20" stroke="#FFFFFF" stroke-width="7"/>
+  <circle cx="98" cy="112" r="5" fill="#FFFFFF"/>
+
+  <!-- Title & Subtitle -->
+  <text x="152" y="96" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="38" font-weight="700">账号星球 AccountBoy</text>
+  <text x="152" y="130" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400">一站式海外账号 · AI 工具 · 影音会员 · 礼品充值卡聚合平台</text>
+
+  <!-- Category Pills -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500">
+    <rect x="64" y="168" width="96" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.1"/>
+    <text x="112" y="191" fill="#F3F4F6" text-anchor="middle">苹果 ID</text>
+
+    <rect x="172" y="168" width="108" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.1"/>
+    <text x="226" y="191" fill="#F3F4F6" text-anchor="middle">Telegram</text>
+
+    <rect x="292" y="168" width="96" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.1"/>
+    <text x="340" y="191" fill="#F3F4F6" text-anchor="middle">TikTok</text>
+
+    <rect x="400" y="168" width="96" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.1"/>
+    <text x="448" y="191" fill="#F3F4F6" text-anchor="middle">推特 X</text>
+
+    <rect x="508" y="168" width="96" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.1"/>
+    <text x="556" y="191" fill="#F3F4F6" text-anchor="middle">谷歌 ID</text>
+
+    <rect x="616" y="168" width="104" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.1"/>
+    <text x="668" y="191" fill="#F3F4F6" text-anchor="middle">Netflix</text>
+
+    <rect x="732" y="168" width="100" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.1"/>
+    <text x="782" y="191" fill="#F3F4F6" text-anchor="middle">AI 专区</text>
+  </g>
+
+  <!-- Promo CTA Bar -->
+  <rect x="64" y="226" width="520" height="52" rx="12" fill="url(#badge)"/>
+  <text x="90" y="258" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700">专属优惠码：tgg666   ·   点击直达官网下单立享优惠 →</text>
+
+  <!-- Right Card Summary -->
+  <rect x="890" y="64" width="246" height="192" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <text x="918" y="102" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14">热门商品参考起售价</text>
+  <text x="918" y="138" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16">Telegram 账号</text>
+  <text x="1108" y="138" fill="#FF4D6D" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="700" text-anchor="end">¥ 9.9 起</text>
+  <text x="918" y="170" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16">Instagram 账号</text>
+  <text x="1108" y="170" fill="#FF4D6D" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="700" text-anchor="end">¥ 15 起</text>
+  <text x="918" y="202" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16">TikTok 账号</text>
+  <text x="1108" y="202" fill="#FF4D6D" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="700" text-anchor="end">¥ 18.8 起</text>
+  <text x="918" y="234" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16">苹果 ID / 推特</text>
+  <text x="1108" y="234" fill="#FF4D6D" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="700" text-anchor="end">¥ 20 起</text>
+</svg>
